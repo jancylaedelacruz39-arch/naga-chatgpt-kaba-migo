@@ -1,0 +1,81 @@
+/* Funny Engr Themed Style 😎⚙️ */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: "Comic Sans MS", "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ffb6c1, #ffd580, #b3ffab);
+    animation: bgMove 6s infinite alternate ease-in-out;
+}
+
+/* Background slowly changes to make it feel alive */
+@keyframes bgMove {
+    0% { background-position: left; }
+    100% { background-position: right; }
+}
+
+.container {
+    text-align: center;
+    background-color: #fff8dc;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+    border: 3px dashed #ff4081;
+    transform: rotate(-1deg);
+    transition: 0.3s ease;
+}
+
+.container:hover {
+    transform: rotate(1deg) scale(1.03);
+}
+
+.header_text {
+    font-size: 3em;
+    color: #ff1493;
+    text-shadow: 2px 2px #ffd700;
+    animation: shake 1.5s infinite;
+}
+
+/* Make the header shake a little (like it's laughing) */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-3px); }
+}
+
+.gif_container {
+    margin-top: 30px;
+}
+
+.gif_container img {
+    width: 100%; 
+    max-width: 450px;
+    height: auto;
+    border-radius: 20px;
+    border: 3px solid #ff69b4;
+    animation: floaty 3s ease-in-out infinite;
+}
+
+/* Floating animation for the GIF */
+@keyframes floaty {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Add a funny footer text if you want */
+footer {
+    margin-top: 20px;
+    font-size: 1.2em;
+    color: #444;
+    font-weight: bold;
+    animation: blink 1.2s infinite;
+}
+
+/* Blinking footer animation */
+@keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+}
